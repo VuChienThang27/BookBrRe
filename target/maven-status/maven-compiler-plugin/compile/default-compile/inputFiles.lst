@@ -1,0 +1,16 @@
+D:\Django_project\BookBrRe\src\main\java\dao\BookDAO.java
+D:\Django_project\BookBrRe\src\main\java\dao\BorrowDAO.java
+D:\Django_project\BookBrRe\src\main\java\dao\DAO.java
+D:\Django_project\BookBrRe\src\main\java\dao\PaymentDAO.java
+D:\Django_project\BookBrRe\src\main\java\dao\ReaderDAO.java
+D:\Django_project\BookBrRe\src\main\java\dao\ReturnDAO.java
+D:\Django_project\BookBrRe\src\main\java\dao\SlipDAO.java
+D:\Django_project\BookBrRe\src\main\java\model\Book.java
+D:\Django_project\BookBrRe\src\main\java\model\Borrow.java
+D:\Django_project\BookBrRe\src\main\java\model\Borrowed.java
+D:\Django_project\BookBrRe\src\main\java\model\BorrowItem.java
+D:\Django_project\BookBrRe\src\main\java\model\Payment.java
+D:\Django_project\BookBrRe\src\main\java\model\Reader.java
+D:\Django_project\BookBrRe\src\main\java\model\Return.java
+D:\Django_project\BookBrRe\src\main\java\model\ReturnedItem.java
+D:\Django_project\BookBrRe\src\main\java\model\Slip.java

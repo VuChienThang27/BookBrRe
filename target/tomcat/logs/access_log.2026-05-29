@@ -1,0 +1,9 @@
+0:0:0:0:0:0:0:1 - - [29/May/2026:01:08:47 +0700] "GET /library/BorrowedListView.jsp?idReader=1 HTTP/1.1" 200 1633 http-bio-8081-exec-1 862
+0:0:0:0:0:0:0:1 - - [29/May/2026:01:08:47 +0700] "GET /library/BorrowedListView.jsp?idReader=1 HTTP/1.1" 200 1633 http-bio-8081-exec-2 305
+0:0:0:0:0:0:0:1 - - [29/May/2026:01:08:55 +0700] "GET /library/ReturnView.jsp?itemId=1&idReader=1 HTTP/1.1" 200 888 http-bio-8081-exec-4 28
+0:0:0:0:0:0:0:1 - - [29/May/2026:01:09:03 +0700] "POST /library/PaymentView.jsp HTTP/1.1" 200 592 http-bio-8081-exec-5 55
+0:0:0:0:0:0:0:1 - - [29/May/2026:01:09:06 +0700] "GET /library/LibrarianHomeView.jsp HTTP/1.1" 200 541 http-bio-8081-exec-6 36
+0:0:0:0:0:0:0:1 - - [29/May/2026:01:09:08 +0700] "GET /library/ScanView.jsp?flow=return HTTP/1.1" 200 674 http-bio-8081-exec-7 21
+0:0:0:0:0:0:0:1 - - [29/May/2026:01:09:10 +0700] "GET /library/BorrowedListView.jsp?idReader=1 HTTP/1.1" 200 1133 http-bio-8081-exec-8 18
+0:0:0:0:0:0:0:1 - - [29/May/2026:01:10:04 +0700] "GET /library/BorrowedListView.jsp?idReader=1 HTTP/1.1" 200 1133 http-bio-8081-exec-10 21
+0:0:0:0:0:0:0:1 - - [29/May/2026:01:11:29 +0700] "GET /library/ScanView.jsp HTTP/1.1" 200 674 http-bio-8081-exec-2 1

@@ -1,0 +1,16 @@
+model\Slip.class
+model\Borrowed.class
+dao\BookDAO.class
+dao\DAO.class
+model\Reader.class
+model\ReturnedItem.class
+model\Payment.class
+dao\BorrowDAO.class
+dao\SlipDAO.class
+dao\ReturnDAO.class
+model\Return.class
+model\BorrowItem.class
+dao\PaymentDAO.class
+model\Book.class
+model\Borrow.class
+dao\ReaderDAO.class
